@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { Exemplo1Component } from './components/exemplo1/exemplo1.component';
+import { Exemplo1Component } from './components/exemplo1/exemplo1.component';   
 import { Exemplo2Component } from './components/exemplo2/exemplo2.component';
 import { Exemplo3Component } from './components/exemplo3/exemplo3.component';
 
